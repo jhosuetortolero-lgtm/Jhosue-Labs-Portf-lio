@@ -11,6 +11,37 @@ import type { Project, ProjectCategory } from '../types/project';
  */
 export const projects: Project[] = [
   {
+    id: 'aivo',
+    title: 'AIVO',
+    category: 'SAAS',
+    year: '2026',
+    featured: true,
+    status: 'online',
+    technologies: ['Go', 'React', 'TypeScript', 'PostgreSQL', 'Redis', 'Tailwind CSS', 'Docker'],
+    projectUrl: 'https://aivo.ia.br/',
+    repositoryUrl: null,
+    image: '/images/projects/aivo-640.webp',
+    shortDescription: {
+      'pt-BR':
+        'CRM com IA para concessionárias e revendas de carros e motos, com atendimento pelo WhatsApp e Instagram, funil de vendas e gestão de estoque.',
+      'en-US':
+        'AI-powered CRM for car and motorcycle dealerships, with WhatsApp and Instagram messaging, a sales pipeline and inventory management.',
+      es: 'CRM con IA para concesionarios de autos y motos, con atención por WhatsApp e Instagram, embudo de ventas y gestión de inventario.',
+    },
+    fullDescription: {
+      'pt-BR':
+        'O AIVO reúne atendimento, estoque, agenda de test-drives, simulação de financiamento e gestão financeira em um só painel. A IA responde com base no estoque da loja e encaminha a conversa para um vendedor quando necessário. Cada revenda tem uma conta isolada e pode personalizar a marca e usar domínio próprio.',
+      'en-US':
+        'AIVO brings customer conversations, inventory, test-drive scheduling, financing estimates and financial management into one dashboard. Its AI answers using the dealership’s inventory and hands conversations over to a salesperson when needed. Each dealership has an isolated account and can use its own branding and domain.',
+      es: 'AIVO reúne atención al cliente, inventario, agenda de pruebas de manejo, simulación de financiación y gestión financiera en un solo panel. La IA responde según el inventario de la tienda y deriva la conversación a un vendedor cuando hace falta. Cada concesionario tiene una cuenta aislada y puede usar su propia marca y dominio.',
+    },
+    imageAlt: {
+      'pt-BR': 'Tela de login da plataforma AIVO',
+      'en-US': 'AIVO platform sign-in screen',
+      es: 'Pantalla de inicio de sesión de la plataforma AIVO',
+    },
+  },
+  {
     id: 'intellizap-ai',
     title: 'IntelliZap AI',
     category: 'AI',
